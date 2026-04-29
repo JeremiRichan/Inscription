@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Inscription</class>
+ <widget class="QMainWindow" name="Inscription">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1298</width>
+    <height>717</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Système d'Inscription</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QFrame" name="frame">
+    <property name="geometry">
+     <rect>
+      <x>479</x>
+      <y>120</y>
+      <width>341</width>
+      <height>420</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <widget class="QLabel" name="labelTitreLogin">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>10</y>
+       <width>341</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>  Connexion</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="linUsername">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>80</y>
+       <width>281</width>
+       <height>45</height>
+      </rect>
+     </property>
+     <property name="placeholderText">
+      <string>Username</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="linePassword">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>165</y>
+       <width>281</width>
+       <height>45</height>
+      </rect>
+     </property>
+     <property name="echoMode">
+      <enum>QLineEdit::EchoMode::Password</enum>
+     </property>
+     <property name="placeholderText">
+      <string>Password</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>250</y>
+       <width>181</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Se connecter</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelInfoLogin">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>320</y>
+       <width>281</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_2">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1298</width>
+      <height>717</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <widget class="QWidget" name="widget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>460</width>
+       <height>320</height>
+      </rect>
+     </property>
+     <widget class="QLabel" name="labelTitreFormulaire">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>5</y>
+        <width>440</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string> Formulaire d'inscription</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineNom">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>50</y>
+        <width>360</width>
+        <height>45</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Nom : (ex: RAKOTO)</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="linePrenom">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>110</y>
+        <width>360</width>
+        <height>45</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Prenom : (ex: Jean)</string>
+      </property>
+     </widget>
+     <widget class="QDateEdit" name="datenaissance">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>170</y>
+        <width>360</width>
+        <height>45</height>
+       </rect>
+      </property>
+      <property name="displayFormat">
+       <string>dd/MM/yyyy</string>
+      </property>
+      <property name="calendarPopup">
+       <bool>true</bool>
+      </property>
+      <property name="date">
+       <date>
+        <year>2000</year>
+        <month>1</month>
+        <day>1</day>
+       </date>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="bouttonInscrire">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>255</y>
+        <width>120</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string> Inscrire</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="bouttonModifier">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>255</y>
+        <width>120</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string> Modifier</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="bouttonEffacer">
+      <property name="geometry">
+       <rect>
+        <x>290</x>
+        <y>255</y>
+        <width>120</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string> Effacer</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="widget_2" native="true">
+     <property name="geometry">
+      <rect>
+       <x>490</x>
+       <y>10</y>
+       <width>800</width>
+       <height>661</height>
+      </rect>
+     </property>
+     <widget class="QLabel" name="labelTitreListe">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>300</y>
+        <width>350</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>  Liste des personnes inscrites</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelCompteur">
+      <property name="geometry">
+       <rect>
+        <x>560</x>
+        <y>5</y>
+        <width>130</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Total : 0</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="bouttonVersLogin">
+      <property name="geometry">
+       <rect>
+        <x>700</x>
+        <y>5</y>
+        <width>90</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string> Login</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="lineRecherche">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>60</y>
+        <width>400</width>
+        <height>45</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Rechercher par nom ou prénom...</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="bouttonRecherche">
+      <property name="geometry">
+       <rect>
+        <x>415</x>
+        <y>60</y>
+        <width>130</width>
+        <height>45</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string> Rechercher</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="bouttonReinitialiser">
+      <property name="geometry">
+       <rect>
+        <x>560</x>
+        <y>60</y>
+        <width>130</width>
+        <height>45</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>↩ Réinitialiser</string>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="tablePersonnes">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>350</y>
+        <width>795</width>
+        <height>271</height>
+       </rect>
+      </property>
+      <property name="editTriggers">
+       <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+      </property>
+      <property name="alternatingRowColors">
+       <bool>true</bool>
+      </property>
+      <property name="selectionMode">
+       <enum>QAbstractItemView::SelectionMode::SingleSelection</enum>
+      </property>
+      <property name="selectionBehavior">
+       <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+      </property>
+      <column>
+       <property name="text">
+        <string>ID</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Nom</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Prénom</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Date de naissance</string>
+       </property>
+      </column>
+     </widget>
+     <widget class="QPushButton" name="bouttonPremiere">
+      <property name="geometry">
+       <rect>
+        <x>180</x>
+        <y>630</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>|&lt;</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="bouttonPrecedente">
+      <property name="geometry">
+       <rect>
+        <x>225</x>
+        <y>630</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>&lt;</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelPage">
+      <property name="geometry">
+       <rect>
+        <x>270</x>
+        <y>630</y>
+        <width>110</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Page 0 / 0</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="bouttonSuivante">
+      <property name="geometry">
+       <rect>
+        <x>385</x>
+        <y>630</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>&gt;</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="bouttonDerniere">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>630</y>
+        <width>40</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>&gt;|</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelRaccourci">
+      <property name="geometry">
+       <rect>
+        <x>510</x>
+        <y>300</y>
+        <width>260</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Ctrl+C : annuler suppression</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelInfoPagination">
+      <property name="geometry">
+       <rect>
+        <x>480</x>
+        <y>630</y>
+        <width>200</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1298</width>
+     <height>23</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
